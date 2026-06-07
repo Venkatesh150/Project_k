@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Forest Sounds — Interactive Animal Sounds</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Forest Sounds</h1>
+    <p class="subtitle">Hover or tap an animal to hear its sound</p>
+  </header>
+
+  <main class="gallery" id="gallery">
+    <!-- Animal cards (image filenames and sound filenames must match) -->
+    <div class="card" data-sound="sounds/lion.mp3" tabindex="0" aria-label="Lion">
+      <img src="images/lion.png" alt="Lion" />
+      <div class="label">Lion</div>
+    </div>
+
+    <div class="card" data-sound="sounds/elephant.mp3" tabindex="0" aria-label="Elephant">
+      <img src="images/elephant.png" alt="Elephant" />
+      <div class="label">Elephant</div>
+    </div>
+
+    <div class="card" data-sound="sounds/bird.mp3" tabindex="0" aria-label="Bird">
+      <img src="images/bird.png" alt="Bird" />
+      <div class="label">Bird</div>
+    </div>
+
+    <div class="card" data-sound="sounds/wolf.mp3" tabindex="0" aria-label="Wolf">
+      <img src="images/wolf.png" alt="Wolf" />
+      <div class="label">Wolf</div>
+    </div>
+
+    <div class="card" data-sound="sounds/deer.mp3" tabindex="0" aria-label="Deer">
+      <img src="images/deer.png" alt="Deer" />
+      <div class="label">Deer</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <small>Made with nature in mind</small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
